@@ -18,4 +18,5 @@ The project is managed with [Waterfall Methodology](https://www.projectmanager.c
 
 ![Waterfall Methodology](https://umsl.edu/~hugheyd/is6840/images/Waterfall_model.png)
 
+![Point State Diagram](https://user-images.githubusercontent.com/55844389/81948723-a2ae0200-9634-11ea-8c7f-c232f94d72d7.jpg)
 
