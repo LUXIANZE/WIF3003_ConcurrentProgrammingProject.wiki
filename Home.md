@@ -17,4 +17,5 @@ This is where the in-depth discussion of the project implementation will be. Thi
 The project is managed with [Waterfall Methodology](https://www.projectmanager.com/software/use-cases/waterfall-methodology) as its requirements are clear and concise, the project is also rather small in size in comparison to conventional system in production.
 
 ![Waterfall Methodology](https://umsl.edu/~hugheyd/is6840/images/Waterfall_model.png)
+![](https://drive.google.com/open?id=1u81Jy9zkgaQk3T0TBMkAQqHQcrX9KTRnhttps://drive.google.com/open?id=1u81Jy9zkgaQk3T0TBMkAQqHQcrX9KTRn)
 
