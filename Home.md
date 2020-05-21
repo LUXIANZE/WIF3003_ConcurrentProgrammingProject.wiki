@@ -10,7 +10,7 @@
 |**Sia Sim Cheong**         | WIF170150 (17073949/1)|Develop Project prototype to detect possible risks |
 |**Clement Saw Kiat Chun**  | WIF170032 (17077081/1)|Prepare class diagram and state diagram            |
 
-This page generally update the project progress. For other project related details, navigate through the side-bar on the right.
+This page generally updates the project progress. For other project related details, navigate through the side-bar on the right.
 
 ## Current Progress
 The team has gone through series of discussions for the project designs and what framework to use. Considering speed and quality are both at stake, framework is chosen as they are stable and ready to use. The framework chosen as for now is to use React with Spring boot as server side framework.
