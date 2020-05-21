@@ -15,8 +15,8 @@ With the help of various modelling for Object-Oriented Design, we are able to re
 |Runnable Class|Point Class|
 |-----|----|
 |![image](https://user-images.githubusercontent.com/55844389/82531072-37eb5200-9b71-11ea-84be-eaa66ac4b136.png)|![image](https://user-images.githubusercontent.com/55844389/82531180-69641d80-9b71-11ea-8052-028991823767.png)|
-<br/><br/>
 
+<br/><br/>
 ## Activity Diagram
 ![image](https://user-images.githubusercontent.com/55844389/82537334-776b6b80-9b7c-11ea-8ca3-8c3a095972a5.png)
 
