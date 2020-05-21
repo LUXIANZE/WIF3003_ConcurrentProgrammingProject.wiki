@@ -9,3 +9,4 @@
 * **[Project Implementation](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Implementation)**
 * **[Issue & Solutions](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Issues-Encountered-&-Solutions)**
 * **[Videos](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Videos)**
+    * [First Success Setup](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Videos#first-success-setup)
