@@ -4,4 +4,4 @@
     * [Class Diagram](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Design#class-diagram)
     * [State Diagrams](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Design#state-diagrams)
     * [Activity Diagram](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Design#activity-diagram)
-* **[Issue Encountered & Solutions](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Issues-Encountered-&-Solutions)**
+* **[Issue & Solutions](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Issues-Encountered-&-Solutions)**
