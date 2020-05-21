@@ -5,3 +5,4 @@
     * [State Diagrams](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Design#state-diagrams)
     * [Activity Diagram](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Design#activity-diagram)
 * **[Issue & Solutions](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Issues-Encountered-&-Solutions)**
+* **[Videos](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Videos)**
