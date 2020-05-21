@@ -1,3 +1,4 @@
+### Wiki Directory
 * **[Project Introduction](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Introduction)**
 * **[Project Design](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Design)**
     * [Project Architecture](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Design#project-architecture)
