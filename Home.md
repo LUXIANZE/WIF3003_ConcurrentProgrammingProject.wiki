@@ -1,4 +1,4 @@
-<img width=100% src="https://user-images.githubusercontent.com/55844389/82544317-87d51380-9b87-11ea-899f-fd177a49bf96.png">
+<img width=100% src="https://user-images.githubusercontent.com/55844389/82562329-992e1800-9ba7-11ea-9c30-775f8b4213e5.png"/>
 
 ## Team Members:
 
