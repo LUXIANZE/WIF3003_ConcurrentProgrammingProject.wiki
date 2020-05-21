@@ -1,6 +1,11 @@
 ### Wiki Directory
+
 * **[Home](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki)**
+    * [Team Members](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki#team-members)
+    * [Current Progress](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki#current-progress)
 * **[Project Introduction](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Introduction)**
+    * [Introduction](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Introduction#introduction)
+    * [Project Initiation](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Introduction#project-initiation)
 * **[Project Design](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Design)**
     * [Project Architecture](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Design#project-architecture)
     * [Class Diagram](https://github.com/LUXIANZE/WIF3003_ConcurrentProgrammingProject/wiki/Project-Design#class-diagram)
