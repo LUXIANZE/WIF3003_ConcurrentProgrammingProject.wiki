@@ -1,0 +1,1 @@
+The project has done basic setup and is ready for development, the development schedule will be uploaded soo.
