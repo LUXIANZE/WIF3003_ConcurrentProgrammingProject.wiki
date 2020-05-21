@@ -1,5 +1,3 @@
-# Welcome to the WIF3003_ConcurrentProgrammingProject wiki!<br/><br/>
-
 ## Introduction
 This is where the in-depth discussion of the project implementation will be. This repository is being set up at **9th MAY 2020** (Saturday). The project members will work on the algorithm of project implementation together.
 
