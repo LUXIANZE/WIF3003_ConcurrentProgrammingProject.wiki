@@ -12,3 +12,12 @@ Task distributed as:
 |Board + StopTask|Sia|
 
 The tasks are expected to be done by 28th MAY 2020.
+
+## 2nd JUNE 2020
+Simple Unit Tests are carried out before merging, however certain flaws still were detected through static testing, the details:
+
+* PointGenerator helper class that provides general functions that does not require instantiation was created by Ka Chun. Merged by Lu.
+* Point Class was created by Clement, Reviewed by Lu. A few redundant methods are being discussed and agreed to be deleted.
+* Edge Class was created by Yaw, no problem hence proceed to merge.
+* PointPairingThread was created by Lu, renamed to PointPairingTask for better naming. Reviewed by Ka Chun and Yaw, carried out modifications accordingly before merging by Ka Chun.
+* Board and StopTask, currently under construction by Sia.
