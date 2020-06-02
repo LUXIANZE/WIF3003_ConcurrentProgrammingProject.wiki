@@ -13,7 +13,7 @@
 This page generally updates the project progress. For other project related details, navigate through the side-bar on the right.
 
 ## Current Progress 
-### 27th MAY 2020
+### 22nd MAY 2020
 The team has gone through series of discussions for the project designs and what framework to use. Considering speed and quality are both at stake, framework is chosen as they are stable and ready to use. The framework chosen as for now is to use React with Spring boot as server side framework.
 
 The current progress of team is at the beginning of implementation phase. All members have to make sure that the setup runs smoothly at own machine. There is no restriction of IDE to use, all members can do according to personal favour. The coding will start with both server side and client side asynchronously.
