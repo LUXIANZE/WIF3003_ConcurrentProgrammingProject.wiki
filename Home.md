@@ -20,3 +20,9 @@ The current progress of team is at the beginning of implementation phase. All me
 
 ### 2nd JUNE 2020
 The implementation has been carried out for a little bit more than a week. Along the implementation phase, a few things did no went as planned. The progress is not as fast as predicted, and the code structure has changed by a bit. As we want more control over the PointPairingTask, it has been changed to implement Callable interface instead of Runnable. Because of the use of Lombok java library, it saved a lot of effort, the getter and setter of data structures are not required to be coded explicitly and still be able to use without worries.
+
+### 20th JUNE 2020
+The implementation for Front-end animation has begun. Installation of relevant packages and surveys on methods to achieve the effect desired have been carried out. Decided to use overlapping svg shapes to achieve the desired effects.
+
+### 24th JUNE 2020
+The implementation of Front-end has completed with coloured lines representing edges formed by different threads.
