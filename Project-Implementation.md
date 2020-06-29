@@ -21,3 +21,9 @@ Simple Unit Tests are carried out before merging, however certain flaws still we
 * Edge Class was created by Yaw, no problem hence proceed to merge.
 * PointPairingThread was created by Lu, renamed to PointPairingTask for better naming. Reviewed by Ka Chun and Yaw, carried out modifications accordingly before merging by Ka Chun.
 * Board and StopTask, currently under construction by Sia.
+
+## 24th JUNE 2020
+Wrapping up the project
+
+* Prepared executable jar for server instance, coded to be hosted on localhost port 8080.
+* Prepared instructions of executing the project with both Front-end and Back-end launched.
