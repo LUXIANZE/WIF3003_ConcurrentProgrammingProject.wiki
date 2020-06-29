@@ -22,6 +22,16 @@ Simple Unit Tests are carried out before merging, however certain flaws still we
 * PointPairingThread was created by Lu, renamed to PointPairingTask for better naming. Reviewed by Ka Chun and Yaw, carried out modifications accordingly before merging by Ka Chun.
 * Board and StopTask, currently under construction by Sia.
 
+## 20th JUNE 2020
+Construction of Front-end
+
+* Look for possible solutions online
+* Implementation using a single React-component.
+* Front-end development with dummy data.
+* Back-end creating channels for different data.
+* Front-end and Back-end integration.
+* Include colours to identify threads.
+
 ## 24th JUNE 2020
 Wrapping up the project
 
